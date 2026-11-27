@@ -62,16 +62,24 @@ I'm exploring how AI agents and multi-agent systems can observe, analyze, and pr
 
 ## 🚀 Featured Projects
 
-### UrbanGuard
-Residential community management platform centralizing communication, access control, and security processes.
+### [UrbanGuard](https://github.com/eversonLeandro/UrbanGuard-Front)
+Residential community management platform for properties in Colombia, centralizing QR visitor access control, NFC security guard patrols with shift goals, PQRS, maintenance reporting, package tracking, and real-time notifications.
 
-**Architecture:** Microservices · REST APIs · RabbitMQ · JWT / OAuth 2.0
-**Backend:** Java · Spring Boot · Spring Data JPA · PostgreSQL
-**Infrastructure:** Docker · GitHub Actions
+- **Public Mobile App:** [eversonLeandro/UrbanGuard-Front](https://github.com/eversonLeandro/UrbanGuard-Front) — Kotlin · Android · MVVM · Hilt
+- **Distributed Backend *(private team repository)*:** 5 Spring Boot microservices · REST APIs · PostgreSQL + Flyway · Redis · RabbitMQ · Auth0 (OAuth 2.0 / JWT) · FCM
+- **DevOps & Quality:** Docker · GitHub Actions · SonarCloud · Azure Container Apps
 
-`Java` `Spring Boot` `Microservices` `PostgreSQL` `Docker`
+`Java` `Spring Boot` `Kotlin` `Microservices` `PostgreSQL` `Redis` `RabbitMQ` `Auth0` `Docker`
 
-### Multi-Agent QA System
+### [Academic Project Management System](https://github.com/eversonLeandro/MicroServiceSPMFinal)
+Microservices platform connecting companies, university coordinators, and senior students to publish, evaluate, and assign real-world software engineering projects.
+
+- **Repository:** [eversonLeandro/MicroServiceSPMFinal](https://github.com/eversonLeandro/MicroServiceSPMFinal)
+- **Architecture & Stack:** Hexagonal Architecture · Java · Spring Boot · RabbitMQ · Keycloak · JavaFX
+
+`Java` `Spring Boot` `Hexagonal Architecture` `RabbitMQ` `Keycloak` `Microservices`
+
+### Multi-Agent QA System *(in progress)*
 Human-in-the-Loop multi-agent system that assists software quality analysis in Java/Spring Boot projects. AI agents observe code, flag potential issues, and propose improvements — developers stay responsible for reviewing and approving every change.
 
 `AI Agents` `Human-in-the-Loop` `Java` `Spring Boot` `Docker`
