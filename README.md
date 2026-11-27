@@ -8,7 +8,7 @@
 Backend Developer from Popayán, Colombia. Systems Engineering student building APIs and microservices with Java and Spring Boot.
 </p>
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,ts,react,postgres,docker,git,github,aws,kotlin&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,ts,react,postgres,docker,githubactions,git,azure,aws,kotlin&theme=dark" alt="Tech stack icons" />
 
 </div>
 
@@ -39,8 +39,10 @@ Backend Developer from Popayán, Colombia. Systems Engineering student building 
 **Data & Messaging**
 <img src="https://skillicons.dev/icons?i=postgres,rabbitmq&theme=dark" alt="Data and messaging stack" />
 
-**Infrastructure & Tools**
-<img src="https://skillicons.dev/icons?i=docker,git,githubactions,aws&theme=dark" alt="Infrastructure and tools stack" />
+**Infrastructure, Cloud & CI/CD**
+<img src="https://skillicons.dev/icons?i=docker,git,githubactions,azure,aws&theme=dark" alt="Infrastructure, cloud and CI/CD stack" />
+
+`CI/CD Pipelines` `GitHub Actions` `Docker & Compose` `SonarCloud` `Azure Container Apps`
 
 **AI & Agents**
 `Agent orchestration` `Tool use / function calling` `MCP` `Human-in-the-Loop design`
@@ -67,9 +69,9 @@ Residential community management platform for properties in Colombia, centralizi
 
 - **Public Mobile App:** [eversonLeandro/UrbanGuard-Front](https://github.com/eversonLeandro/UrbanGuard-Front) — Kotlin · Android · MVVM · Hilt
 - **Distributed Backend *(private team repository)*:** 5 Spring Boot microservices · REST APIs · PostgreSQL + Flyway · Redis · RabbitMQ · Auth0 (OAuth 2.0 / JWT) · FCM
-- **DevOps & Quality:** Docker · GitHub Actions · SonarCloud · Azure Container Apps
+- **CI/CD & DevOps:** Automated CI/CD pipelines with GitHub Actions · SonarCloud · Docker · Azure Container Apps
 
-`Java` `Spring Boot` `Kotlin` `Microservices` `PostgreSQL` `Redis` `RabbitMQ` `Auth0` `Docker`
+`Java` `Spring Boot` `Kotlin` `Microservices` `PostgreSQL` `Redis` `RabbitMQ` `Auth0` `CI/CD` `GitHub Actions` `Docker`
 
 ### [Academic Project Management System](https://github.com/eversonLeandro/MicroServiceSPMFinal)
 Microservices platform connecting companies, university coordinators, and senior students to publish, evaluate, and assign real-world software engineering projects.
